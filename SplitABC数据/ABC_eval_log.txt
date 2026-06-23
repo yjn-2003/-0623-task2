@@ -1,0 +1,30 @@
+[fix_lerobot_loading] All 8 patches applied successfully
+============================================================
+Zero-Shot Evaluation: ACT on Environment D
+  Checkpoint: D:\nann2\Desktop\深度学习与空间智能期末\outputs\act_splitABC\checkpoints\last\pretrained_model
+  Dataset:    D:\nann2\Desktop\深度学习与空间智能期末\calvin-lerobot\splitD
+  Device:     cuda
+============================================================
+
+Loading Environment D dataset...
+Resolving data files: 100%|██████████████████████████████████████████████████████████| 5124/5124 [00:00<00:00, 33323.95it/s]
+Loading dataset shards: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:04<00:00,  6.44it/s]
+  Frames: 308918
+  Episodes: 5124
+
+Loading model from D:\nann2\Desktop\深度学习与空间智能期末\outputs\act_splitABC\checkpoints\last\pretrained_model...
+  Parameters: 83,899,597
+  Config n_action_steps: 20
+  Config n_obs_steps: 1
+
+Evaluating on 308918 frames...
+Eval: 100%|█████████████████████████████████████████████████████████████████████████████| 4827/4827 [24:38<00:00,  3.27it/s]
+
+============================================================
+Evaluation Results (Environment D - Zero Shot)
+============================================================
+  Samples:     308918
+  Avg MSE:     0.054941 +/- 0.111429
+  Avg L1:      0.129167 +/- 0.083319
+  Per-dim MSE: ['0.0525', '0.0356', '0.0338', '0.0222', '0.0231', '0.0849', '0.1324']
+  Per-dim L1:  ['0.1497', '0.1232', '0.1292', '0.1084', '0.1132', '0.1813', '0.0992']

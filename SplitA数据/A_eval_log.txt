@@ -1,0 +1,75 @@
+[fix_lerobot_loading] All 6 patches applied successfully
+============================================================
+Zero-Shot Evaluation: ACT on Environment D
+  Checkpoint: D:\nann2\Desktop\深度学习与空间智能期末\outputs\act_splitA\checkpoints\last\pretrained_model
+  Dataset:    D:\nann2\Desktop\深度学习与空间智能期末\calvin-lerobot\splitD
+  Device:     cuda
+============================================================
+
+Loading Environment D dataset...
+Resolving data files: 100%|██████████████████████████████████████████████████████████| 5124/5124 [00:00<00:00, 21575.09it/s]
+Loading dataset shards: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:03<00:00,  7.69it/s]
+  Frames: 308918
+  Episodes: 5124
+
+Loading model from D:\nann2\Desktop\深度学习与空间智能期末\outputs\act_splitA\checkpoints\last\pretrained_model...
+  Parameters: 83,899,597
+  Config n_action_steps: 20
+  Config n_obs_steps: 1
+
+Evaluating on 308918 frames...
+Eval: 100%|█████████████████████████████████████████████████████████████████████████████| 4827/4827 [28:52<00:00,  2.79it/s]
+
+============================================================
+Evaluation Results (Environment D - Zero Shot)
+============================================================
+  Samples:     308918
+  Avg MSE:     0.069034 +/- 0.129592
+  Avg L1:      0.145005 +/- 0.091130
+  Per-dim MSE: ['0.0585', '0.0408', '0.0424', '0.0230', '0.0269', '0.0991', '0.1924']
+  Per-dim L1:  ['0.1621', '0.1344', '0.1498', '0.1113', '0.1244', '0.1995', '0.1334']
+
+Results saved to: D:\nann2\Desktop\深度学习与空间智能期末\eval_results_splitD.json
+Text report saved to: D:\nann2\Desktop\深度学习与空间智能期末\eval_results_splitD.txt
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from C:\Users\nann2\_netrc.
+wandb: Currently logged in as: nann2003 (nann2003-fudan-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.24.2
+wandb: Run data is saved locally in D:\nann2\Desktop\深度学习与空间智能期末\wandb\run-20260618_132945-0te7ra8m
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run eval_splitD_zero_shot
+wandb:  View project at https://wandb.ai/nann2003-fudan-university/calvin_act
+wandb:  View run at https://wandb.ai/nann2003-fudan-university/calvin_act/runs/0te7ra8m
+wandb: 
+wandb: Run history:
+wandb:  eval_splitD/dim_0_l1 ▁
+wandb: eval_splitD/dim_0_mse ▁
+wandb:  eval_splitD/dim_1_l1 ▁
+wandb: eval_splitD/dim_1_mse ▁
+wandb:  eval_splitD/dim_2_l1 ▁
+wandb: eval_splitD/dim_2_mse ▁
+wandb:  eval_splitD/dim_3_l1 ▁
+wandb: eval_splitD/dim_3_mse ▁
+wandb:  eval_splitD/dim_4_l1 ▁
+wandb: eval_splitD/dim_4_mse ▁
+wandb:                    +8 ...
+wandb: 
+wandb: Run summary:
+wandb:  eval_splitD/dim_0_l1 0.16214
+wandb: eval_splitD/dim_0_mse 0.05851
+wandb:  eval_splitD/dim_1_l1 0.13435
+wandb: eval_splitD/dim_1_mse 0.04079
+wandb:  eval_splitD/dim_2_l1 0.1498
+wandb: eval_splitD/dim_2_mse 0.04238
+wandb:  eval_splitD/dim_3_l1 0.11131
+wandb: eval_splitD/dim_3_mse 0.02304
+wandb:  eval_splitD/dim_4_l1 0.12444
+wandb: eval_splitD/dim_4_mse 0.02689
+wandb:                    +8 ...
+wandb: 
+wandb:  View run eval_splitD_zero_shot at: https://wandb.ai/nann2003-fudan-university/calvin_act/runs/0te7ra8m
+wandb:  View project at: https://wandb.ai/nann2003-fudan-university/calvin_act
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: .\wandb\run-20260618_132945-0te7ra8m\logs
+WandB logged successfully.
+
+[OK] Evaluation complete!
